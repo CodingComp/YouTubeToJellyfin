@@ -1,0 +1,27 @@
+{
+  "name": "YouTube to Jellyfin",
+  "description": "Downloads a video from YouTube to Jellyfin",
+  "background": {
+    "service_worker": "downloader.js"
+  },
+  "host_permissions": [
+    "https://*youtube.com/watch*"
+  ],
+  "version": "0.1",
+  "manifest_version": 3,
+  "action": {
+    "default_icon": "images/icon.png"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["images/download_btn_icon.png"],
+      "matches": ["<all_urls>"] 
+    }
+  ],
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["downloader.js"],
+    "css": [ "downloader.css" ],
+    "run_at": "document_end"
+  }]
+}

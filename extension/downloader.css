@@ -1,0 +1,13 @@
+.downloadBtn {
+    background-color: transparent;
+    border: 0;
+    width: 100%;
+    height: 100%;
+    float:left;
+}
+
+.btnImg {
+    pointer-events: none;
+    width: 100%;
+    height: 100%;
+}
